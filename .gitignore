@@ -4,9 +4,6 @@ __pycache__/
 *.py[cod]
 .env
 
-# Local backups and reproducible outputs
+# Local backups and demo data
 /backup_*/
-/processed/
-/figures/
-/results.json
 /demo/
